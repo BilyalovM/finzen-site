@@ -3,71 +3,166 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FinZen — Политика конфиденциальности</title>
+<meta name="color-scheme" content="light dark">
+<title>FinZen — политика конфиденциальности</title>
 <style>
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
          max-width: 720px; margin: 0 auto; padding: 24px 20px 64px; color: #1c1c1e; line-height: 1.6; }
-  h1 { font-size: 28px; margin-bottom: 4px; }
+  h1 { font-size: 28px; line-height: 1.25; margin-bottom: 4px; }
   h2 { font-size: 20px; margin-top: 32px; }
+  hr { margin: 48px 0 32px; border: none; border-top: 1px solid #e5e5ea; }
+  li { margin: 4px 0; }
   .muted { color: #6e6e73; font-size: 14px; }
-  .logo { width: 56px; height: 56px; border-radius: 14px; background: linear-gradient(135deg, #168A62, #34C759);
+  .logo { width: 56px; height: 56px; border-radius: 14px; background: #168A62;
           display: flex; align-items: center; justify-content: center; color: #fff; font-size: 28px; font-weight: 700; margin-bottom: 16px; }
+  .card { background: #f2f2f7; border-radius: 14px; padding: 4px 18px; margin: 12px 0; }
   a { color: #168A62; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #000; color: #f2f2f7; }
+    .card { background: #1c1c1e; } .muted { color: #98989d; } hr { border-color: #38383a; } a { color: #34C77B; }
+  }
 </style>
 </head>
 <body>
 <div class="logo">F</div>
 <h1>Политика конфиденциальности FinZen</h1>
-<p class="muted">Обновлено: 23 июля 2026 г.</p>
+<p class="muted">Обновлено: 28 декабря 2026 г. <a href="#en">English</a></p>
 
-<p>FinZen — приложение для учёта личных финансов. Мы построили его по принципу
-«приватность прежде всего»: ваши финансовые данные принадлежат только вам.</p>
+<p>FinZen — приложение для учёта личных и семейных финансов. Своего сервера у него нет.
+Рекламы, сторонних трекеров и аналитических SDK в приложении нет, данные мы не продаём.</p>
 
-<h2>Какие данные мы собираем</h2>
-<p><strong>Никакие.</strong> FinZen не собирает, не передаёт и не продаёт ваши персональные данные.
-У приложения нет собственных серверов — вся информация (счета, операции, бюджеты, цели)
-хранится локально на вашем устройстве.</p>
+<h2>Где хранятся ваши финансы</h2>
+<p>Операции, счета, бюджеты, цели, долги и чеки хранятся на вашем устройстве.
+В iCloud они попадают в трёх случаях:</p>
+<ul>
+  <li><strong>Резервные копии.</strong> Хранятся в вашем личном iCloud в зашифрованном виде. Автоматические копии
+  включены сразу, их можно отключить в разделе «Резервные копии».</li>
+  <li><strong>Синхронизация между вашими устройствами.</strong> Работает, только если вы её включите.</li>
+  <li><strong>Общий бюджет и общие долги.</strong> Общие операции видят только те, кого вы пригласили.</li>
+</ul>
+<p>Доступа к вашему личному хранилищу iCloud у нас нет.</p>
 
-<h2>Банковские выписки</h2>
-<p>Файлы выписок (PDF, Excel, CSV, изображения) обрабатываются полностью на устройстве.
-Распознавание текста выполняется системными средствами iOS без отправки данных в интернет.
-FinZen не запрашивает логины и пароли от интернет-банка и не подключается к банковским счетам.</p>
+<h2>Что мы собираем, если вы это включите</h2>
+<p>Обе функции по умолчанию выключены. Собранное не связано с вашей личностью и не используется для рекламы
+и отслеживания.</p>
+<ul>
+  <li><strong>Обезличенная статистика.</strong> Одна запись в месяц в базе iCloud FinZen: сколько раз открывали приложение
+  и какими функциями пользовались, версии приложения и iOS, страна, основная валюта и возрастная группа, если вы её указали.
+  Сумм, магазинов, счетов, имени и почты в ней нет. Она нужна, чтобы понимать, какие функции полезны.</li>
+  <li><strong>Категории магазинов от сообщества.</strong> В общую базу уходят название магазина и выбранная вами категория,
+  без сумм, дат и имени. По ним FinZen подсказывает категории другим пользователям.</li>
+</ul>
+<p>iCloud помечает такие записи внутренним номером. Узнать по нему, кто вы, мы не можем.</p>
 
-<h2>Face ID / Touch ID</h2>
-<p>Биометрия используется только для защиты входа в приложение. Проверка выполняется
-операционной системой; FinZen не имеет доступа к биометрическим данным.</p>
+<h2>Выписки, чеки и Apple Pay</h2>
+<p>Выписки, скриншоты и фото чеков распознаются на устройстве. FinZen не спрашивает логин и пароль от банка
+и не подключается к банковским счетам. Доступа к Wallet и данным карты у него нет: сумму, магазин и название карты
+после покупки передаёт команда, которую вы сами добавляете в приложение «Команды».</p>
 
-<h2>Уведомления</h2>
-<p>Локальные уведомления (напоминания о бюджетах и подписках) формируются на устройстве
-и никуда не отправляются.</p>
+<h2>Голосовой ввод</h2>
+<p>Микрофон работает, только пока вы диктуете трату. Речь распознаёт система Apple: на устройстве или,
+если это невозможно, на серверах Apple. Мы записи голоса не получаем.</p>
 
-<h2>Встроенные покупки</h2>
-<p>Разовые покупки «Поддержать проект» обрабатываются Apple через App Store.
-Мы не получаем данные вашей банковской карты. Подробнее — в
-<a href="https://www.apple.com/legal/privacy/">политике конфиденциальности Apple</a>.</p>
+<h2>AI-советник</h2>
+<p>По умолчанию советник работает на устройстве. Если вы введёте свой ключ Google Gemini или OpenAI,
+вместе с вопросом туда уйдёт сводка: баланс, доходы и расходы за месяц, категории, бюджеты, цели, подписки
+и число долгов. Список операций и названия счетов не отправляются. Запрос обрабатывается по правилам
+<a href="https://policies.google.com/privacy">Google</a> или <a href="https://openai.com/policies/privacy-policy/">OpenAI</a>.</p>
 
-<h2>Резервные копии</h2>
-<p>Резервную копию данных вы создаёте вручную — файл сохраняется туда, куда вы укажете
-(например, в «Файлы» или на Google Диск). Передача файла происходит напрямую между вашим
-устройством и выбранным вами хранилищем.</p>
+<h2>Курсы валют</h2>
+<p>Курсы FinZen загружает с open.er-api.com и mig.kz. Ваши финансовые данные в этих запросах не передаются.</p>
 
-<h2>Аналитика и реклама</h2>
-<p>В приложении нет рекламы, сторонних трекеров и аналитических SDK.</p>
+<h2>Face ID, Touch ID и уведомления</h2>
+<p>Биометрию проверяет iOS, FinZen получает только ответ «да» или «нет».
+Напоминания о бюджетах и платежах создаются на устройстве.</p>
 
-<h2>Данные детей</h2>
-<p>Приложение не предназначено для детей младше 4 лет и не собирает данные ни о ком,
-включая детей.</p>
+<h2>Как отозвать согласие и удалить данные</h2>
+<ul>
+  <li>Статистику и категории сообщества можно выключить в настройках FinZen в любой момент: отправка сразу прекратится.
+  Уже отправленные записи обезличены, поэтому найти среди них ваши мы не можем.</li>
+  <li>Данные на устройстве удаляются вместе с приложением.</li>
+  <li>Копии и данные синхронизации в iCloud удаляются в настройках iPhone: ваше имя → iCloud → Хранилище → FinZen.</li>
+</ul>
+
+<h2>Дети</h2>
+<p>FinZen не рассчитан специально на детей. Имя и возрастная группа, если вы их укажете, хранятся на устройстве.
+Возрастная группа попадает в статистику, только если вы её включили.</p>
 
 <h2>Изменения политики</h2>
-<p>При изменении политики мы обновим эту страницу и дату в её заголовке.</p>
+<p>Если политика изменится, мы обновим эту страницу и дату в её начале.</p>
 
 <h2>Контакты</h2>
-<p>Вопросы о конфиденциальности: <a href="mailto:SUPPORT_EMAIL">SUPPORT_EMAIL</a></p>
+<p>Вопросы о конфиденциальности: <a href="mailto:m7078350794@gmail.com">m7078350794@gmail.com</a></p>
 
-<hr style="margin-top:40px;border:none;border-top:1px solid #e5e5ea;">
-<p class="muted">FinZen — Privacy Policy (English summary): FinZen does not collect, transmit
-or sell any personal data. All financial data is stored locally on your device. Bank statement
-files are processed entirely on-device. In-app purchases are handled by Apple. No ads, no trackers.
-Contact: SUPPORT_EMAIL</p>
+<hr>
+<div lang="en" id="en">
+<h1>FinZen Privacy Policy</h1>
+<p class="muted">Updated: December 28, 2026</p>
+
+<p>FinZen is a personal and family finance tracker. It has no server of its own, no ads, no third-party trackers
+and no analytics SDKs. We do not sell data.</p>
+
+<h2>Where your finances are stored</h2>
+<p>Transactions, accounts, budgets, goals, debts and receipts are stored on your device.
+They reach iCloud in three cases:</p>
+<ul>
+  <li><strong>Backups</strong> are kept encrypted in your personal iCloud. Automatic backups are on from the start
+  and can be turned off on the Backups screen.</li>
+  <li><strong>Sync between your devices</strong> works only if you turn it on.</li>
+  <li><strong>Shared budget and shared debts.</strong> Shared transactions are visible only to the people you invite.</li>
+</ul>
+<p>We have no access to your personal iCloud storage.</p>
+
+<h2>What we collect if you turn it on</h2>
+<p>Both features are off by default. The data is not linked to your identity and is not used for advertising or tracking.</p>
+<ul>
+  <li><strong>Anonymous statistics.</strong> One record a month in FinZen's iCloud database: how many times the app was opened
+  and which features were used, app and iOS versions, country, main currency, and age group if you chose one.
+  It contains no amounts, merchants, accounts, name or email. We use it to see which features are useful.</li>
+  <li><strong>Community store categories.</strong> The merchant name and the category you chose go to a shared database,
+  without amounts, dates or your name. FinZen uses them to suggest categories to other users.</li>
+</ul>
+<p>iCloud marks these records with an internal number. We cannot tell from it who you are.</p>
+
+<h2>Statements, receipts and Apple Pay</h2>
+<p>Statements, screenshots and receipt photos are recognized on the device. FinZen does not ask for bank logins
+and does not connect to bank accounts. It has no access to Wallet or card details: the amount, merchant and card name
+are passed after a purchase by a shortcut that you add to the Shortcuts app yourself.</p>
+
+<h2>Voice input</h2>
+<p>The microphone is used only while you dictate an expense. Speech is recognized by Apple's system, on the device or,
+when that is not possible, on Apple's servers. We do not receive voice recordings.</p>
+
+<h2>AI advisor</h2>
+<p>By default the advisor works on the device. If you enter your own Google Gemini or OpenAI key, a summary is sent there
+with your question: balance, income and expenses for the month, categories, budgets, goals, subscriptions and the number of debts.
+The list of transactions and account names are not sent. The request is handled under the
+<a href="https://policies.google.com/privacy">Google</a> or <a href="https://openai.com/policies/privacy-policy/">OpenAI</a> policy.</p>
+
+<h2>Exchange rates</h2>
+<p>FinZen downloads rates from open.er-api.com and mig.kz. These requests contain none of your financial data.</p>
+
+<h2>Face ID, Touch ID and notifications</h2>
+<p>iOS performs the biometric check and tells FinZen only whether it passed.
+Budget and payment reminders are created on the device.</p>
+
+<h2>Withdrawing consent and deleting data</h2>
+<ul>
+  <li>Statistics and community categories can be turned off in FinZen's settings at any time, and sending stops at once.
+  Records already sent are anonymous, so we cannot find yours among them.</li>
+  <li>Data on the device is deleted together with the app.</li>
+  <li>Backups and sync data in iCloud are deleted in iPhone Settings: your name → iCloud → Storage → FinZen.</li>
+</ul>
+
+<h2>Children</h2>
+<p>FinZen is not aimed at children. Your name and age group, if you enter them, are stored on the device.
+The age group is included in the statistics only if you turned them on.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, we will update this page and the date at the top.</p>
+
+<h2>Contact</h2>
+<p>Privacy questions: <a href="mailto:m7078350794@gmail.com">m7078350794@gmail.com</a></p>
+</div>
 </body>
 </html>

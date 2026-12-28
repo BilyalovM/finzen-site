@@ -3,55 +3,96 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FinZen — Поддержка</title>
+<meta name="color-scheme" content="light dark">
+<title>FinZen — поддержка</title>
 <style>
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
          max-width: 720px; margin: 0 auto; padding: 24px 20px 64px; color: #1c1c1e; line-height: 1.6; }
-  h1 { font-size: 28px; margin-bottom: 4px; }
+  h1 { font-size: 28px; line-height: 1.25; margin-bottom: 4px; }
   h2 { font-size: 20px; margin-top: 32px; }
+  hr { margin: 48px 0 32px; border: none; border-top: 1px solid #e5e5ea; }
+  li { margin: 4px 0; }
   .muted { color: #6e6e73; font-size: 14px; }
-  .logo { width: 56px; height: 56px; border-radius: 14px; background: linear-gradient(135deg, #168A62, #34C759);
+  .logo { width: 56px; height: 56px; border-radius: 14px; background: #168A62;
           display: flex; align-items: center; justify-content: center; color: #fff; font-size: 28px; font-weight: 700; margin-bottom: 16px; }
-  .card { background: #f2f2f7; border-radius: 14px; padding: 16px 18px; margin: 12px 0; }
+  .card { background: #f2f2f7; border-radius: 14px; padding: 4px 18px; margin: 12px 0; }
   a { color: #168A62; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #000; color: #f2f2f7; }
+    .card { background: #1c1c1e; } .muted { color: #98989d; } hr { border-color: #38383a; } a { color: #34C77B; }
+  }
 </style>
 </head>
 <body>
 <div class="logo">F</div>
-<h1>FinZen — Поддержка</h1>
-<p class="muted">Учёт личных финансов: импорт банковских выписок, бюджеты, цели и виджеты.</p>
+<h1>FinZen — поддержка</h1>
+<p class="muted">Учёт личных и семейных финансов для iPhone и Apple Watch. <a href="#en">English</a></p>
 
 <h2>Связаться с нами</h2>
 <div class="card">
   <p>Напишите нам, и мы ответим в течение 1–2 дней:</p>
-  <p><strong>Email:</strong> <a href="mailto:SUPPORT_EMAIL">SUPPORT_EMAIL</a></p>
+  <p><strong>Почта:</strong> <a href="mailto:m7078350794@gmail.com">m7078350794@gmail.com</a></p>
 </div>
 
 <h2>Частые вопросы</h2>
 
+<p><strong>Как записывать покупки Apple Pay автоматически?</strong><br>
+Ещё → Настройки → «Покупки Apple Pay». Добавьте готовую команду, включите в ней автоматизацию
+и один раз запустите её. После этого покупки, оплаченные Apple Pay, записываются сами.</p>
+
 <p><strong>Как импортировать выписку из банка?</strong><br>
-Откройте вкладку «Импорт», выберите файл выписки (PDF, Excel, CSV или скриншот).
-FinZen распознает операции и разложит их по категориям. Поддерживаются выписки
-Kaspi, Halyk, Freedom, Forte и других банков.</p>
+Сейчас поддерживается выписка Kaspi Gold в PDF. Откройте Ещё → Настройки →
+«Экспериментальные функции», включите общий тумблер и «Импорт выписок». Затем откройте Ещё → «Импорт (бета)» и выберите файл.
+Перед сохранением FinZen покажет список операций и сверит итоги с выпиской.</p>
 
 <p><strong>Баланс не совпадает с банком — что делать?</strong><br>
-Проверьте, что импортированы все операции за период, и что у счёта задан правильный
-начальный баланс (Настройки → Счета). При импорте выписки баланс подтягивается автоматически.</p>
+Откройте счёт для изменения и впишите сумму в поле «Фактический остаток в банке».
+FinZen сам пересчитает начальный остаток.</p>
 
-<p><strong>Как открыть тёмную тему?</strong><br>
-Тёмная тема открывается навсегда после любой разовой поддержки проекта
-(Настройки → Поддержать проект). Покупку можно восстановить на новом устройстве
-кнопкой «Восстановить покупки».</p>
+<p><strong>Как вести общий бюджет?</strong><br>
+Ещё → Настройки → «Общие финансы». Создайте общий счёт и отправьте приглашение.
+Бюджет синхронизируется через iCloud, его видят только те, кого вы пригласили.</p>
 
-<p><strong>Где хранятся мои данные?</strong><br>
-Только на вашем устройстве. FinZen не имеет серверов и не передаёт данные в интернет.
-Подробнее — в <a href="privacy.html">политике конфиденциальности</a>.</p>
+<p><strong>Как включить тёмную тему?</strong><br>
+Ещё → Настройки → «Тема». Можно выбрать светлую, тёмную или как в системе.</p>
 
 <p><strong>Как сделать резервную копию?</strong><br>
-Настройки → Резервное копирование. Файл копии можно сохранить в «Файлы» или на Google Диск
-и восстановить на любом устройстве.</p>
+Ещё → Настройки → «Резервные копии в iCloud». Копии создаются сами, пока включено
+«Автоматическое резервное копирование». Там же копию можно создать вручную или восстановить.</p>
 
-<h2>Политика конфиденциальности</h2>
-<p><a href="privacy.html">Открыть политику конфиденциальности</a></p>
+<p><strong>Приложение платное?</strong><br>
+Нет. FinZen бесплатный, в нём нет рекламы, подписок и встроенных покупок.</p>
+
+<p><strong>Где хранятся мои данные?</strong><br>
+На вашем устройстве и, если вы пользуетесь копиями или синхронизацией, в iCloud.
+Подробнее — в <a href="privacy.html">политике конфиденциальности</a>.</p>
+
+<hr>
+<div lang="en" id="en">
+<h1>FinZen — Support</h1>
+<p class="muted">Personal and family finance tracker for iPhone and Apple Watch.</p>
+
+<h2>Contact</h2>
+<div class="card">
+  <p>Write to us and we will reply within 1–2 days:</p>
+  <p><strong>Email:</strong> <a href="mailto:m7078350794@gmail.com">m7078350794@gmail.com</a></p>
+</div>
+
+<h2>Common questions</h2>
+<p><strong>How do I record Apple Pay purchases automatically?</strong><br>
+More → Settings → Apple Pay purchases. Add the ready-made shortcut, turn on its automation and run it once.</p>
+
+<p><strong>Which bank statements can I import?</strong><br>
+Kaspi Gold statements in PDF. First open More → Settings → Experimental features and turn on the main switch and statement import.</p>
+
+<p><strong>The balance does not match my bank. What can I do?</strong><br>
+Edit the account and fill in Actual bank balance. FinZen recalculates the opening balance.</p>
+
+<p><strong>Is FinZen free?</strong><br>
+Yes. There are no ads, subscriptions or in-app purchases.</p>
+
+<p><strong>Where is my data stored?</strong><br>
+On your device and, if you use backups or sync, in iCloud. See the <a href="privacy.html#en">privacy policy</a>.</p>
+</div>
 </body>
 </html>
